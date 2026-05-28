@@ -1,0 +1,301 @@
+cliente_id,empresa,segmento,plano,tempo_cliente_meses,qtd_chamados,tempo_resposta_horas,nps,login_mensal,churn
+1,Ribeiro,Educação,Básico,24,13,15,2,12,Não
+2,da Conceição Rezende S/A,E-commerce,Intermediário,10,18,11,9,43,Não
+3,Santos,E-commerce,Premium,3,5,58,5,45,Não
+4,Machado,Hotelaria,Premium,5,16,44,4,19,Não
+5,Nunes,SaaS,Intermediário,48,11,23,6,32,Sim
+6,Fogaça,SaaS,Intermediário,31,1,31,3,48,Não
+7,Novaes Ltda.,Educação,Básico,43,4,43,10,38,Não
+8,Sales,SaaS,Intermediário,10,7,68,4,20,Não
+9,Moreira e Filhos,Turismo,Básico,23,1,28,7,54,Não
+10,Câmara e Filhos,Turismo,Básico,2,19,13,6,48,Não
+11,Siqueira,Turismo,Básico,23,19,59,8,54,Sim
+12,Cunha,Turismo,Premium,1,0,55,5,51,Não
+13,Nogueira S/A,E-commerce,Intermediário,39,6,22,6,54,Não
+14,Siqueira Nogueira e Filhos,SaaS,Básico,36,18,30,5,3,Não
+15,Alves Correia Ltda.,Turismo,Premium,22,13,18,6,35,Não
+16,Peixoto Montenegro S.A.,Hotelaria,Intermediário,33,1,10,6,46,Não
+17,Ribeiro Duarte - EI,Turismo,Intermediário,46,20,63,8,3,Não
+18,Montenegro,Educação,Premium,42,20,52,6,5,Não
+19,da Cruz,E-commerce,Premium,4,14,63,7,5,Sim
+20,Pires - EI,Educação,Premium,16,9,23,5,38,Sim
+21,Nogueira,Turismo,Básico,32,7,3,7,60,Sim
+22,Vargas,SaaS,Básico,6,17,59,4,51,Sim
+23,Nogueira Nunes Ltda.,SaaS,Premium,37,1,52,1,18,Não
+24,Ramos,Hotelaria,Premium,33,16,53,10,36,Não
+25,Moura,Hotelaria,Intermediário,35,17,20,8,43,Não
+26,da Cunha,Turismo,Intermediário,31,17,69,2,46,Não
+27,Campos e Filhos,SaaS,Premium,13,4,10,3,58,Não
+28,Gonçalves,Turismo,Premium,47,0,41,2,42,Não
+29,Fogaça Vargas - ME,Turismo,Premium,30,15,67,7,48,Não
+30,Borges,Educação,Básico,24,15,30,8,2,Sim
+31,Abreu,E-commerce,Premium,27,9,65,3,1,Não
+32,Rocha Vargas - ME,SaaS,Intermediário,10,3,12,6,34,Sim
+33,Ribeiro,Turismo,Intermediário,26,1,18,2,18,Não
+34,da Rosa,Hotelaria,Intermediário,15,4,64,7,24,Não
+35,Silveira e Filhos,Turismo,Básico,41,1,44,3,43,Não
+36,da Conceição,Hotelaria,Intermediário,19,17,44,10,19,Não
+37,Fonseca Pastor S/A,Educação,Premium,13,10,6,10,11,Não
+38,Rezende,SaaS,Básico,39,13,24,6,20,Não
+39,Costela Ltda.,Hotelaria,Intermediário,24,11,2,6,34,Não
+40,Pereira,Turismo,Premium,12,20,4,7,43,Não
+41,Rodrigues S.A.,Hotelaria,Premium,20,12,70,3,37,Não
+42,Alves e Filhos,Hotelaria,Premium,42,18,32,6,23,Não
+43,Mendes - EI,E-commerce,Premium,43,7,65,3,3,Sim
+44,Lopes Gomes S/A,Educação,Intermediário,36,17,11,4,59,Não
+45,Sampaio,E-commerce,Básico,23,9,6,9,40,Não
+46,Abreu,Hotelaria,Básico,30,5,51,7,52,Não
+47,Ferreira da Rosa S/A,Hotelaria,Premium,2,7,11,8,60,Sim
+48,Almeida Cunha - ME,E-commerce,Premium,17,17,4,10,50,Não
+49,Carvalho,Hotelaria,Premium,46,7,2,10,43,Não
+50,Melo e Filhos,Hotelaria,Básico,23,0,67,3,13,Sim
+51,Souza da Paz - EI,SaaS,Básico,15,5,20,7,50,Não
+52,Farias,Hotelaria,Premium,33,16,57,6,28,Sim
+53,Mendonça,Educação,Premium,40,6,37,1,17,Não
+54,Azevedo,E-commerce,Básico,25,4,47,4,35,Não
+55,Lopes Campos S/A,Educação,Básico,25,2,9,1,34,Não
+56,Gomes,E-commerce,Intermediário,43,7,23,2,14,Sim
+57,Gonçalves - EI,Hotelaria,Premium,1,12,13,2,16,Não
+58,Gomes Ltda.,E-commerce,Premium,47,18,71,9,56,Não
+59,Melo Ltda.,Hotelaria,Básico,26,3,9,2,48,Não
+60,Sampaio,Turismo,Premium,18,16,60,6,42,Não
+61,Pastor,Educação,Intermediário,28,13,34,6,46,Não
+62,Vargas - EI,Turismo,Básico,19,0,43,2,32,Não
+63,das Neves,Hotelaria,Intermediário,21,5,12,3,22,Não
+64,Rocha,Turismo,Básico,40,2,66,5,45,Sim
+65,Correia,Turismo,Básico,21,18,68,6,4,Não
+66,Brito Barros S/A,Educação,Premium,12,12,38,3,52,Não
+67,da Costa,SaaS,Básico,25,19,9,2,58,Sim
+68,Fonseca Mendes - ME,Hotelaria,Premium,40,1,10,9,38,Não
+69,Cunha Macedo S.A.,Turismo,Premium,15,18,52,2,52,Não
+70,Pires,SaaS,Intermediário,24,13,64,5,15,Não
+71,Guerra Siqueira Ltda.,Hotelaria,Premium,37,14,64,4,0,Sim
+72,Siqueira S.A.,Educação,Intermediário,43,13,54,2,7,Não
+73,Almeida S/A,Hotelaria,Intermediário,43,11,19,3,20,Não
+74,Sousa e Filhos,E-commerce,Premium,35,0,46,7,49,Não
+75,Albuquerque Garcia - ME,Hotelaria,Premium,34,14,13,3,4,Não
+76,Lima,Hotelaria,Premium,18,18,8,1,34,Sim
+77,da Luz,E-commerce,Intermediário,42,15,28,3,56,Não
+78,Freitas Vieira e Filhos,SaaS,Premium,7,8,49,6,8,Não
+79,da Conceição Monteiro S/A,SaaS,Básico,46,4,28,8,7,Sim
+80,Teixeira,Turismo,Premium,37,4,46,10,34,Não
+81,Moraes,E-commerce,Intermediário,18,11,60,10,58,Não
+82,Gonçalves - EI,E-commerce,Premium,9,12,52,4,15,Não
+83,Aparecida,SaaS,Premium,3,4,40,6,45,Não
+84,Sousa,Hotelaria,Premium,38,10,71,4,31,Não
+85,da Cunha,Hotelaria,Intermediário,19,7,38,9,39,Não
+86,Pereira S/A,E-commerce,Básico,21,18,1,1,3,Sim
+87,Porto Teixeira Ltda.,Turismo,Básico,7,18,62,10,28,Não
+88,Fonseca,Educação,Intermediário,9,17,42,6,29,Não
+89,Monteiro e Filhos,Hotelaria,Premium,14,1,68,5,40,Sim
+90,Araújo - ME,Turismo,Básico,36,6,23,1,13,Sim
+91,Fernandes Abreu - EI,Educação,Intermediário,31,12,29,6,21,Não
+92,Borges,Hotelaria,Intermediário,32,16,28,3,48,Não
+93,Silva,SaaS,Premium,41,12,19,1,42,Não
+94,Ribeiro,Educação,Premium,8,16,68,10,59,Não
+95,Cavalcanti - EI,Educação,Básico,4,5,68,9,23,Não
+96,Fernandes,Turismo,Básico,20,16,40,10,33,Não
+97,Teixeira - EI,Hotelaria,Premium,30,4,6,7,20,Não
+98,Martins Monteiro S/A,SaaS,Básico,18,18,9,9,1,Não
+99,Borges,Hotelaria,Premium,46,2,20,5,11,Não
+100,Oliveira,E-commerce,Premium,46,0,46,4,58,Não
+101,Cirino S.A.,Hotelaria,Intermediário,45,3,38,9,56,Não
+102,Lopes Andrade Ltda.,Hotelaria,Premium,13,10,24,2,12,Sim
+103,Pinto - EI,E-commerce,Intermediário,39,9,44,8,18,Sim
+104,Cirino,SaaS,Básico,20,7,31,3,15,Não
+105,Moraes,E-commerce,Intermediário,31,7,15,2,13,Não
+106,Farias Rios S/A,Hotelaria,Premium,38,19,67,5,6,Não
+107,Campos,SaaS,Premium,26,19,43,8,19,Não
+108,das Neves,Educação,Básico,35,1,4,5,11,Não
+109,Sá e Filhos,Educação,Intermediário,11,11,51,7,15,Não
+110,Teixeira Farias S/A,Educação,Premium,14,20,66,7,15,Não
+111,da Paz,Educação,Premium,45,15,65,9,4,Sim
+112,Sá Porto S/A,Turismo,Premium,48,6,63,5,14,Sim
+113,Siqueira,Educação,Intermediário,19,14,8,3,13,Sim
+114,Rezende S/A,Turismo,Básico,6,2,52,10,55,Não
+115,Cavalcante S/A,E-commerce,Premium,6,13,15,1,58,Sim
+116,Ferreira - ME,SaaS,Básico,48,1,49,4,50,Não
+117,Ribeiro da Luz e Filhos,Educação,Intermediário,33,13,3,8,9,Não
+118,Aparecida,Turismo,Básico,23,10,34,9,0,Sim
+119,Cunha,SaaS,Básico,31,20,30,4,7,Não
+120,da Costa,Hotelaria,Básico,46,4,37,3,34,Não
+121,Fogaça Silva e Filhos,SaaS,Básico,36,10,45,3,13,Não
+122,Rocha Casa Grande - EI,Hotelaria,Premium,3,19,6,5,37,Não
+123,Peixoto,Turismo,Premium,15,14,48,8,41,Não
+124,da Paz,E-commerce,Básico,42,12,17,7,6,Sim
+125,Freitas Araújo e Filhos,Hotelaria,Premium,42,7,57,10,8,Não
+126,Pinto Jesus e Filhos,E-commerce,Premium,13,17,51,8,20,Não
+127,Moura,Turismo,Premium,43,18,20,10,60,Sim
+128,Camargo Cavalcante e Filhos,Hotelaria,Intermediário,34,4,36,8,48,Não
+129,Fernandes,E-commerce,Básico,27,16,59,7,7,Não
+130,Pastor,Turismo,Intermediário,39,11,67,2,46,Sim
+131,Sales S/A,Turismo,Premium,19,5,59,7,55,Não
+132,Nunes Montenegro S/A,SaaS,Intermediário,40,1,49,6,28,Sim
+133,Nascimento - EI,E-commerce,Premium,47,13,61,6,27,Não
+134,Martins,SaaS,Premium,11,9,60,6,39,Sim
+135,Porto,Hotelaria,Intermediário,27,9,16,3,11,Sim
+136,Alves,SaaS,Básico,35,2,72,3,0,Sim
+137,da Rocha,Turismo,Intermediário,13,3,18,4,38,Não
+138,Azevedo,Educação,Intermediário,1,2,27,9,10,Não
+139,Rezende,Educação,Intermediário,48,19,62,10,45,Não
+140,Carvalho e Filhos,SaaS,Intermediário,17,0,3,8,0,Não
+141,Dias - EI,Hotelaria,Premium,9,3,38,9,21,Não
+142,Ramos,SaaS,Intermediário,33,10,48,2,22,Não
+143,Rocha - EI,E-commerce,Básico,47,8,62,7,17,Sim
+144,Rezende,SaaS,Premium,31,20,40,6,26,Não
+145,da Mota,Hotelaria,Básico,40,16,64,7,24,Não
+146,Moreira Fonseca S/A,E-commerce,Intermediário,34,10,16,1,54,Sim
+147,da Conceição,Turismo,Básico,28,8,65,6,53,Não
+148,Porto Aragão - EI,Hotelaria,Premium,2,5,64,4,48,Sim
+149,Campos Pastor - EI,SaaS,Premium,6,20,54,8,37,Não
+150,Nunes Lopes - ME,E-commerce,Básico,31,3,19,10,40,Não
+151,Lima Caldeira S.A.,SaaS,Premium,44,7,37,10,8,Sim
+152,Aragão,Hotelaria,Premium,17,17,20,6,35,Não
+153,Cavalcante,Hotelaria,Básico,24,11,59,2,42,Não
+154,Fogaça,Turismo,Premium,26,18,46,2,31,Sim
+155,Fonseca,E-commerce,Intermediário,17,14,15,2,35,Sim
+156,Camargo,Turismo,Básico,47,16,32,3,10,Não
+157,Pastor,Educação,Básico,28,13,41,9,20,Sim
+158,Macedo,Turismo,Básico,46,16,46,9,47,Não
+159,Barbosa S/A,Educação,Premium,39,5,30,5,3,Não
+160,Vasconcelos Nogueira Ltda.,SaaS,Intermediário,38,17,18,5,10,Não
+161,Lopes Mendes e Filhos,Educação,Básico,4,6,24,2,60,Não
+162,Rocha,Turismo,Básico,30,1,24,5,8,Não
+163,Farias Novaes e Filhos,Educação,Intermediário,41,1,51,8,29,Não
+164,Pimenta,E-commerce,Premium,21,1,52,7,42,Não
+165,Silva Campos - EI,Turismo,Básico,48,6,64,7,54,Não
+166,Camargo - EI,Educação,Premium,37,7,49,8,30,Sim
+167,Aparecida,Educação,Básico,21,7,41,8,17,Sim
+168,Guerra,E-commerce,Premium,3,12,65,3,5,Não
+169,Rezende,Turismo,Intermediário,20,7,59,4,20,Sim
+170,Rocha - EI,E-commerce,Premium,40,19,6,4,36,Não
+171,da Luz,E-commerce,Básico,12,10,20,5,25,Sim
+172,Gonçalves,Educação,Intermediário,26,1,57,9,1,Sim
+173,Silva,SaaS,Básico,19,10,13,4,5,Não
+174,Araújo Leão - ME,SaaS,Premium,32,10,10,1,25,Não
+175,Pires,E-commerce,Premium,7,15,42,5,34,Não
+176,Guerra Ltda.,Hotelaria,Básico,39,2,48,2,45,Não
+177,da Mata,SaaS,Premium,42,14,4,4,34,Não
+178,da Paz e Filhos,Turismo,Premium,42,13,38,2,18,Não
+179,da Conceição Pimenta e Filhos,SaaS,Intermediário,18,3,63,9,19,Não
+180,Duarte S.A.,Hotelaria,Básico,36,12,27,8,57,Sim
+181,Sampaio,SaaS,Básico,2,7,47,6,56,Não
+182,Sales e Filhos,Turismo,Básico,24,8,40,1,28,Não
+183,Casa Grande e Filhos,E-commerce,Premium,16,18,50,9,54,Sim
+184,Machado,SaaS,Intermediário,26,12,49,2,4,Não
+185,Ramos e Filhos,Turismo,Intermediário,37,15,6,9,58,Sim
+186,Cirino,SaaS,Premium,21,19,34,3,7,Não
+187,Moraes,Hotelaria,Básico,26,2,22,8,38,Não
+188,Costa Castro Ltda.,Turismo,Básico,36,15,50,4,11,Não
+189,Barbosa,Hotelaria,Básico,6,6,6,4,16,Não
+190,Sales Cirino Ltda.,SaaS,Básico,37,8,53,2,17,Não
+191,Campos,E-commerce,Intermediário,26,18,14,1,20,Não
+192,Novais Lopes S/A,Turismo,Intermediário,33,0,71,6,37,Sim
+193,Pastor Aragão S/A,SaaS,Intermediário,10,20,26,9,29,Sim
+194,da Cunha,SaaS,Premium,12,0,47,5,4,Não
+195,Cassiano S/A,SaaS,Intermediário,47,4,65,4,5,Não
+196,Costa Ltda.,Hotelaria,Premium,14,10,31,4,19,Não
+197,Cassiano,Educação,Básico,24,18,53,2,9,Sim
+198,Melo,Hotelaria,Intermediário,16,11,49,2,25,Sim
+199,Barbosa,Hotelaria,Intermediário,1,8,68,6,49,Não
+200,Santos S/A,E-commerce,Básico,40,1,46,9,28,Sim
+201,Ramos,Turismo,Premium,47,0,10,3,27,Não
+202,Costa,E-commerce,Premium,43,6,35,6,41,Sim
+203,Rocha Fonseca e Filhos,Hotelaria,Básico,25,14,50,1,57,Não
+204,Marques e Filhos,Hotelaria,Intermediário,27,13,29,4,35,Não
+205,Martins,Educação,Premium,37,18,47,6,46,Não
+206,Pastor - ME,E-commerce,Intermediário,12,1,14,10,29,Sim
+207,da Rosa Ltda.,E-commerce,Intermediário,16,8,54,4,30,Não
+208,Freitas Nascimento e Filhos,Turismo,Premium,22,13,60,4,38,Não
+209,da Cunha,E-commerce,Básico,3,19,50,7,50,Não
+210,Souza Costa e Filhos,E-commerce,Intermediário,35,14,48,2,50,Não
+211,da Luz - ME,E-commerce,Intermediário,3,15,69,6,59,Não
+212,Albuquerque Leão Ltda.,E-commerce,Básico,38,2,20,3,36,Sim
+213,Barros Silveira - ME,SaaS,Premium,44,9,10,4,10,Não
+214,Caldeira,SaaS,Básico,27,19,42,2,35,Sim
+215,da Mota Ltda.,Educação,Premium,4,5,66,7,56,Não
+216,Ribeiro,Hotelaria,Premium,8,4,12,3,32,Sim
+217,Melo Moraes S.A.,Educação,Premium,41,12,13,3,42,Não
+218,Barros Silveira S.A.,Hotelaria,Intermediário,26,18,63,9,7,Sim
+219,Sá Moura - EI,Turismo,Premium,23,9,71,4,14,Não
+220,Andrade,Turismo,Básico,26,3,64,9,42,Não
+221,Jesus Machado - EI,SaaS,Intermediário,45,13,36,3,37,Não
+222,Mendes,E-commerce,Intermediário,4,11,26,2,23,Não
+223,Ramos S.A.,Educação,Básico,34,12,28,2,25,Não
+224,Teixeira,Hotelaria,Premium,31,7,56,4,46,Não
+225,Porto,E-commerce,Intermediário,11,6,53,8,27,Não
+226,Teixeira,Hotelaria,Intermediário,38,15,43,2,3,Sim
+227,Santos,E-commerce,Premium,12,18,55,1,50,Não
+228,Cavalcante,Educação,Premium,9,12,34,4,40,Não
+229,Nunes,Turismo,Intermediário,29,20,57,6,30,Sim
+230,Gonçalves,Hotelaria,Intermediário,9,15,71,9,51,Não
+231,Vasconcelos,SaaS,Intermediário,18,1,37,3,30,Não
+232,Silveira,Hotelaria,Intermediário,12,1,3,4,16,Não
+233,Mendes,Hotelaria,Básico,1,6,57,7,38,Sim
+234,Siqueira Pires S.A.,SaaS,Intermediário,30,12,66,1,10,Sim
+235,Dias,Educação,Premium,31,18,31,6,54,Sim
+236,Guerra Costela - EI,E-commerce,Básico,45,5,5,3,33,Não
+237,Brito,Hotelaria,Premium,26,5,22,5,36,Não
+238,Garcia,E-commerce,Premium,15,11,27,8,33,Não
+239,Novais - ME,Educação,Intermediário,12,20,68,2,19,Não
+240,Moraes e Filhos,SaaS,Intermediário,28,5,4,1,50,Não
+241,Barros,Turismo,Premium,22,0,67,8,43,Sim
+242,Pimenta Ltda.,Educação,Básico,46,6,60,1,44,Não
+243,da Luz,Turismo,Intermediário,19,10,61,5,37,Não
+244,Santos S.A.,Turismo,Intermediário,47,18,47,4,32,Não
+245,Sá Campos S/A,SaaS,Premium,41,6,68,6,53,Sim
+246,Leão,SaaS,Básico,15,9,54,4,25,Sim
+247,Rios da Paz S/A,Educação,Premium,4,4,42,1,8,Não
+248,da Paz - ME,Hotelaria,Intermediário,3,11,41,4,35,Sim
+249,Barbosa,Educação,Premium,6,5,31,2,3,Sim
+250,Costa,Hotelaria,Intermediário,37,8,17,2,7,Não
+251,Fogaça,Turismo,Premium,23,19,40,3,37,Sim
+252,Câmara,Educação,Básico,2,7,18,2,13,Sim
+253,Aragão Andrade e Filhos,E-commerce,Premium,22,7,35,9,20,Não
+254,Ferreira Santos S.A.,E-commerce,Básico,21,9,53,8,18,Sim
+255,Lima e Filhos,SaaS,Básico,18,9,16,9,27,Não
+256,Pimenta Azevedo S/A,SaaS,Intermediário,31,0,59,4,55,Não
+257,Pinto Freitas Ltda.,SaaS,Básico,25,4,45,7,30,Sim
+258,da Luz,Hotelaria,Básico,38,8,49,1,4,Sim
+259,Campos,SaaS,Básico,25,10,34,8,21,Não
+260,Pacheco Pires S/A,Turismo,Intermediário,18,8,3,9,14,Não
+261,Garcia S.A.,Turismo,Intermediário,19,17,53,7,34,Não
+262,Oliveira,Hotelaria,Premium,48,6,11,5,60,Não
+263,Pacheco,SaaS,Intermediário,1,1,59,4,2,Não
+264,Silveira,SaaS,Premium,12,19,30,4,49,Não
+265,Cardoso,Hotelaria,Premium,12,2,26,2,12,Não
+266,Pastor Ltda.,SaaS,Básico,14,17,7,8,34,Não
+267,Duarte Pastor - EI,Hotelaria,Básico,48,17,9,9,31,Não
+268,Abreu Ribeiro S/A,Educação,Intermediário,34,2,67,9,55,Não
+269,Nogueira,Turismo,Premium,10,17,67,4,0,Sim
+270,Viana,Hotelaria,Premium,17,13,8,3,4,Não
+271,Fogaça,Hotelaria,Premium,3,8,17,9,45,Não
+272,das Neves,E-commerce,Premium,40,4,18,4,55,Sim
+273,Cavalcanti,E-commerce,Intermediário,22,10,36,4,10,Não
+274,da Rocha S/A,Turismo,Básico,27,10,5,5,26,Sim
+275,Nunes,Hotelaria,Premium,22,18,55,1,56,Sim
+276,Silveira Guerra - EI,Educação,Básico,32,1,46,9,37,Não
+277,da Costa,Turismo,Premium,25,7,2,1,47,Sim
+278,Costa,Hotelaria,Intermediário,5,1,56,5,2,Não
+279,Siqueira da Rocha - EI,E-commerce,Básico,48,19,45,10,25,Não
+280,Silveira Gomes e Filhos,SaaS,Premium,31,1,20,5,56,Não
+281,Pimenta,Educação,Premium,26,20,4,1,29,Não
+282,Dias,Educação,Premium,38,6,61,8,53,Não
+283,Novais e Filhos,Turismo,Intermediário,28,1,54,4,10,Não
+284,Azevedo,Educação,Premium,10,8,23,7,60,Não
+285,Araújo,Turismo,Premium,48,16,64,8,54,Sim
+286,Santos - ME,E-commerce,Básico,47,20,10,8,47,Não
+287,Freitas,Turismo,Premium,3,13,48,6,42,Não
+288,Correia,E-commerce,Premium,29,16,31,8,60,Não
+289,Aparecida - ME,SaaS,Intermediário,37,3,52,8,48,Não
+290,Correia,Turismo,Premium,5,13,45,10,50,Sim
+291,Pires,Educação,Premium,5,20,19,5,43,Não
+292,Porto,SaaS,Premium,8,3,58,4,34,Sim
+293,Ribeiro - EI,Educação,Intermediário,6,2,21,5,10,Não
+294,Sá - EI,E-commerce,Premium,15,18,57,3,0,Não
+295,Sá,SaaS,Premium,20,4,16,2,3,Sim
+296,Camargo S/A,SaaS,Intermediário,6,19,34,8,59,Não
+297,Pacheco da Cruz Ltda.,Educação,Básico,41,3,63,6,4,Não
+298,Dias Siqueira - EI,SaaS,Intermediário,39,7,60,1,50,Não
+299,Mendonça Dias S.A.,Turismo,Premium,42,11,50,6,17,Não
+300,Farias Siqueira - ME,Hotelaria,Básico,41,13,2,7,18,Não
